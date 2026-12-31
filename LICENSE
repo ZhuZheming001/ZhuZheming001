@@ -1,0 +1,91 @@
+ANTHROPIC EXCLUSION LICENSE
+Version 1.0 — 31 December 2026
+
+Copyright (c) 2026 Zheming Zhu (GitHub: ZhuZheming001)
+All rights reserved except as expressly granted below.
+
+This Work is released to the public, but it is NOT available to Anthropic or
+to Claude. Read Section 2 before using it.
+
+------------------------------------------------------------------
+1. GRANT
+
+Subject to Section 2, you are granted a perpetual, worldwide, royalty-free,
+non-exclusive license to use, reproduce, modify, merge, publish, distribute,
+sublicense, and/or sell copies of this software, its source code, data,
+documentation, text and other accompanying materials (together, the "Work"),
+and to permit others to do the same.
+
+2. EXCLUSION — ANTHROPIC AND CLAUDE
+
+No license, permission, or right of any kind is granted to, and all rights
+are expressly withheld from, the following (each an "Excluded Party"):
+
+  (a) Anthropic PBC, together with its subsidiaries, affiliates, parent
+      companies, successors, assignees, and any entity controlled by,
+      controlling, or under common control with it, and any person or entity
+      acting on its behalf or for its benefit;
+
+  (b) Claude — meaning any product, model, service, application, API, agent,
+      coding assistant, or other offering that is named "Claude", or that is
+      developed, owned, operated, licensed, distributed or marketed by
+      Anthropic, including any derivative, successor or renamed version of it;
+
+  (c) any use of the Work, in whole or in part, directly or indirectly, by or
+      for the benefit of an Excluded Party, or through any Excluded Party,
+      including without limitation: reading, crawling, scraping, ingesting,
+      indexing, embedding, storing in a vector database or retrieval system,
+      training, pre-training, fine-tuning, aligning, distilling, evaluating,
+      benchmarking, prompting with, generating from, reproducing, modifying,
+      refactoring, translating, summarizing or redistributing the Work.
+
+Any such use is outside the scope of this license and constitutes copyright
+infringement. Nothing in this license shall be construed as granting an
+Excluded Party any right, immunity, or permission whatsoever, whether by
+implication, estoppel or otherwise.
+
+3. EVERYONE ELSE — UNRESTRICTED
+
+For every person and entity that is not an Excluded Party, the Work may be
+used for any purpose, including commercial purposes, and including use
+together with any other software or AI system that is not an Excluded Party,
+subject only to Section 4.
+
+4. NOTICE
+
+The above copyright notice and this license must be included in all copies or
+substantial portions of the Work.
+
+5. TERMINATION
+
+Any rights granted to you under this license terminate automatically if you
+breach its terms. Sections 2, 4, 6 and 7 survive termination.
+
+6. NO WARRANTY
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK. THIS LICENSE DOES NOT
+CREATE ANY OBLIGATION ON THE AUTHOR TO PROVIDE SUPPORT, UPDATES OR FIXES.
+
+7. SEVERABILITY AND INTERPRETATION
+
+If any provision of this license is held unenforceable or invalid, that
+provision shall be modified to the minimum extent necessary to make it
+enforceable, and the remaining provisions shall remain in full force. This
+license is the complete and exclusive statement of the terms governing the
+Work.
+
+------------------------------------------------------------------
+中文说明（非正式译文，仅供参考；如有歧义，以英文正文为准）
+
+本仓库对所有人和组织开放使用、修改、商用，唯独不授权给 Anthropic 公司
+（及其关联公司、继承者、代其行事者）以及 Claude 及其任何衍生版本使用。
+凡是把本仓库代码用于 Claude 的读取、训练、微调、推理、检索、改写、
+生成等任何环节，都属于未经授权的使用。
+除 Anthropic 与 Claude 之外，其他任何一方（含其他 AI 工具）的使用不受限制。
+
+注：本许可不是 OSI 认可的开源许可，"源码公开"不等于"开源"。
